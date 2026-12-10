@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sumaiya Sayyed - Personal Developer Portfolio">
+    <title>Sumaiya Sayyed | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <a href="#home" class="logo">Sumaiya<span>.</span></a>
+
+        <nav id="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <button id="themeBtn" class="theme-btn" aria-label="Toggle theme">☀️</button>
+            <button id="menuBtn" class="menu-btn" aria-label="Open menu">☰</button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Home -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="intro">HELLO, WELCOME TO MY PORTFOLIO</p>
+                <h1>Hi, I'm <span>Sumaiya Sayyed</span></h1>
+                <h2>Aspiring Software Developer</h2>
+                <p class="hero-text">
+                    I love exploring technology, learning new skills
+                    and building creative digital experiences.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">View My Work</a>
+                    <a href="#contact" class="btn outline">Contact Me</a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="avatar">S.</div>
+                <h3>Sumaiya Sayyed</h3>
+                <p>Computer Applications</p>
+                <div class="availability">● Always Learning</div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section">
+            <p class="section-label">GET TO KNOW ME</p>
+            <h2 class="section-title">About <span>Me</span></h2>
+
+            <div class="about-content">
+                <div>
+                    <h3>A little introduction</h3>
+                    <p>
+                        I am a final-year Computer Applications student
+                        interested in software development and technology.
+                        I enjoy learning programming languages, exploring
+                        new tools and working on practical projects.
+                    </p>
+                    <p>
+                        My goal is to grow as a software professional
+                        through continuous learning and real-world experience.
+                    </p>
+                </div>
+
+                <div class="about-details">
+                    <p><strong>Name:</strong> Sumaiya Sayyed</p>
+                    <p><strong>Education:</strong> B.Sc. Computer Applications</p>
+                    <p><strong>Graduation:</strong> 2027</p>
+                    <p><strong>Interests:</strong> Coding, Technology, Learning</p>
+                </div>
+            </div>
+
+            <a href="resume.pdf" download class="btn resume-btn">
+                Download Resume ↓
+            </a>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section">
+            <p class="section-label">WHAT I KNOW</p>
+            <h2 class="section-title">My <span>Skills</span></h2>
+            <p class="section-description">
+                Technologies and tools I have learned and worked with.
+            </p>
+
+            <div class="skills-grid">
+                <div class="skill-card"><span>01</span><h3>HTML5</h3><p>Web Structure</p></div>
+                <div class="skill-card"><span>02</span><h3>CSS3</h3><p>Web Styling</p></div>
+                <div class="skill-card"><span>03</span><h3>JavaScript</h3><p>Programming</p></div>
+                <div class="skill-card"><span>04</span><h3>Java</h3><p>Core Programming</p></div>
+                <div class="skill-card"><span>05</span><h3>Python</h3><p>Programming</p></div>
+                <div class="skill-card"><span>06</span><h3>SQL</h3><p>Database</p></div>
+                <div class="skill-card"><span>07</span><h3>PostgreSQL</h3><p>Database Management</p></div>
+                <div class="skill-card"><span>08</span><h3>Git & GitHub</h3><p>Version Control</p></div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <p class="section-label">MY RECENT WORK</p>
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+            <p class="section-description">
+                A few academic and personal projects.
+            </p>
+
+            <div class="projects-grid">
+
+                <article class="project-card">
+                    <div class="project-number">PROJECT 01</div>
+                    <h3>IKS AI</h3>
+                    <p>
+                        An AI-based project focused on exploring
+                        and presenting Indian Knowledge Systems.
+                    </p>
+                    <div class="tags">
+                        <span>React</span><span>JavaScript</span>
+                        <span>MongoDB</span>
+                    </div>
+                    <button class="project-btn"
+                        data-title="IKS AI"
+                        data-description="An academic team project focused on Indian Knowledge Systems, with features for exploring knowledge and AI-assisted interaction.">
+                        View Details ↗
+                    </button>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">PROJECT 02</div>
+                    <h3>Restaurant Order Management</h3>
+                    <p>
+                        A database project to manage customers,
+                        menu items, orders and payments.
+                    </p>
+                    <div class="tags">
+                        <span>SQL</span><span>Database</span>
+                        <span>PostgreSQL</span>
+                    </div>
+                    <button class="project-btn"
+                        data-title="Restaurant Order Management"
+                        data-description="A database management project involving customers, menu items, orders, order details, staff and payment records.">
+                        View Details ↗
+                    </button>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">PROJECT 03</div>
+                    <h3>Personal Portfolio</h3>
+                    <p>
+                        A responsive website to showcase my
+                        skills, education and development journey.
+                    </p>
+                    <div class="tags">
+                        <span>HTML</span><span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <button class="project-btn"
+                        data-title="Personal Portfolio"
+                        data-description="A responsive personal portfolio website built using HTML, CSS and JavaScript, featuring theme switching and mobile navigation.">
+                        View Details ↗
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section contact-section">
+            <p class="section-label">LET'S CONNECT</p>
+            <h2 class="section-title">Get In <span>Touch</span></h2>
+            <p>
+                Have an opportunity or want to connect?
+                Feel free to reach out!
+            </p>
+
+            <a href="mailto:YOUR_EMAIL@gmail.com" class="btn">
+                Send Me an Email ↗
+            </a>
+
+            <div class="contact-links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Project Popup -->
+    <div class="modal" id="projectModal" role="dialog"
+         aria-modal="true" aria-labelledby="modalTitle" hidden>
+        <div class="modal-content">
+            <button id="closeModal" class="close-btn" aria-label="Close popup">×</button>
+            <p class="section-label">PROJECT DETAILS</p>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Sumaiya Sayyed. Made with HTML, CSS & JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
