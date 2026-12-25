@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div>
+                <h1>TaskFlow</h1>
+                <p>Manage your tasks, achieve your goals.</p>
+            </div>
+            <div class="date" id="todayDate"></div>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3 id="totalTasks">0</h3>
+                <p>Total Tasks</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="activeTasks">0</h3>
+                <p>Active Tasks</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="completedTasks">0</h3>
+                <p>Completed Tasks</p>
+            </div>
+        </section>
+
+        <section class="task-form">
+            <h2>Add New Task</h2>
+
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What do you need to do?"
+                    required
+                >
+
+                <select id="category">
+                    <option value="Work
+
+                    <option value="Work">Work</option>
+                    <option value="Personal">Personal</option>
+                    <option value="Study">Study</option>
+                </select>
+
+                <input type="date" id="dueDate" required>
+
+                <button type="submit" id="submitBtn">Add Task</button>
+            </form>
+        </section>
+
+        <section class="task-section">
+            <div class="task-header">
+                <h2>My Tasks</h2>
+                <input type="text" id="searchInput" placeholder="Search tasks...">
+            </div>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+
+            <div id="taskList"></div>
+        </section>
+
+        <footer>
+            <p>TaskFlow © 2026 | Stay focused, stay productive.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
